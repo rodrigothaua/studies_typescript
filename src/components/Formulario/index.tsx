@@ -7,7 +7,7 @@ const Formulario = () => {
     <form className={style.novaTarefa}>
       <div className={style.inputContainer}>
         <label htmlFor="tarefa">
-            Nome:
+            Adicione um novo estudo:
         </label>
         <input
             type="text"
@@ -19,7 +19,7 @@ const Formulario = () => {
       </div>
       <div className={style.inputContainer}>
         <label htmlFor="tempo">
-            Tempo:
+            Tempo
         </label>
         <input
             type="time"
@@ -31,7 +31,9 @@ const Formulario = () => {
             required
         />
       </div>
-      <Botao />
+      <Botao>
+        Adicionar
+      </Botao>
     </form>
   );
 };
